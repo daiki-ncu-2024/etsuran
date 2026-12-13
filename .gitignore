@@ -48,3 +48,9 @@ next-env.d.ts
 .idea/
 *.swp
 *.swo
+
+# SQLite database files
+/data/*.db
+/data/*.db-journal
+/data/*.db-wal
+/data/*.db-shm
